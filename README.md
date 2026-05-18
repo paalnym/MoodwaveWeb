@@ -7,6 +7,7 @@ Public support and privacy pages for Sonarmood.
 When GitHub Pages is enabled, these are the default URLs:
 
 - Privacy Policy: `https://paalnym.github.io/MoodwaveWeb/privacy/`
+- Terms and Conditions: `https://paalnym.github.io/MoodwaveWeb/terms/`
 - Support: `https://paalnym.github.io/MoodwaveWeb/support/`
 
 Use these in App Store Connect until a custom domain is connected.
