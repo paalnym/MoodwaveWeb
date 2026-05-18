@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <g filter="url(#glow)">
+    <path d="M14 33H20L24 24L30 40L36 21L42 35L48 27H54" stroke="url(#wave)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <defs>
+    <filter id="glow" x="8" y="15" width="52" height="31" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_1_1"/>
+    </filter>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E0A1F"/>
+      <stop offset="0.55" stop-color="#241040"/>
+      <stop offset="1" stop-color="#160C2C"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="14" y1="30" x2="54" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8F52FF"/>
+      <stop offset="0.5" stop-color="#D163FF"/>
+      <stop offset="1" stop-color="#FF6F87"/>
+    </linearGradient>
+  </defs>
+</svg>

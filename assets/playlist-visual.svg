@@ -1,0 +1,37 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="480" rx="36" fill="url(#bg)"/>
+  <g opacity="0.75" filter="url(#blurA)">
+    <ellipse cx="158" cy="132" rx="112" ry="86" fill="#7D45FF"/>
+    <ellipse cx="470" cy="120" rx="124" ry="88" fill="#FF5C8A"/>
+    <ellipse cx="360" cy="330" rx="210" ry="98" fill="#6A35D8"/>
+  </g>
+  <g opacity="0.9">
+    <rect x="68" y="72" width="504" height="336" rx="28" fill="rgba(8,9,24,0.72)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="104" y="126" fill="#F8F6FF" font-family="Outfit, Arial, sans-serif" font-size="30" font-weight="700">Neon Rain Jazz</text>
+    <text x="104" y="158" fill="#AEA7CB" font-family="Outfit, Arial, sans-serif" font-size="17">Late night drive • Tokyo glow • smooth synths</text>
+    <rect x="104" y="198" width="432" height="72" rx="22" fill="rgba(255,255,255,0.05)"/>
+    <rect x="124" y="219" width="184" height="12" rx="6" fill="#FF6F87"/>
+    <rect x="124" y="241" width="142" height="10" rx="5" fill="#8F52FF"/>
+    <rect x="104" y="286" width="432" height="18" rx="9" fill="rgba(255,255,255,0.07)"/>
+    <rect x="104" y="318" width="300" height="18" rx="9" fill="rgba(255,255,255,0.07)"/>
+    <rect x="104" y="350" width="214" height="18" rx="9" fill="rgba(255,255,255,0.07)"/>
+    <path d="M355 220C383 180 430 185 458 220C487 255 533 260 544 207" stroke="url(#wave)" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <defs>
+    <filter id="blurA" x="6" y="6" width="628" height="436" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="34" result="effect1_foregroundBlur_1_1"/>
+    </filter>
+    <linearGradient id="bg" x1="53" y1="34" x2="566" y2="445" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#180D35"/>
+      <stop offset="0.48" stop-color="#25104A"/>
+      <stop offset="1" stop-color="#0B0A1D"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="355" y1="220" x2="544" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8F52FF"/>
+      <stop offset="0.52" stop-color="#D163FF"/>
+      <stop offset="1" stop-color="#FF6F87"/>
+    </linearGradient>
+  </defs>
+</svg>
