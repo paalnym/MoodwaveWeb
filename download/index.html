@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Download Sonarmood</title>
+    <meta name="description" content="Redirecting to Sonarmood on the App Store.">
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <main class="page">
+      <a class="back" href="../">Sonarmood</a>
+      <h1>Opening App Store</h1>
+      <p class="updated">If you are not redirected in a moment, use the button below.</p>
+
+      <section>
+        <h2>Download Sonarmood</h2>
+        <p>
+          This link is used for social campaigns and routes you to the official App Store page.
+        </p>
+        <p>
+          <a id="open-app-store" class="button primary inline" href="https://apps.apple.com/us/app/sonarmood/id6766769652" target="_blank" rel="noopener">Open App Store</a>
+        </p>
+      </section>
+
+      <section>
+        <h2>Campaign Link Format</h2>
+        <p>
+          Use links like:
+        </p>
+        <p>
+          <a href="?src=tiktok&campaign=organic&content=night-drive">/download/?src=tiktok&amp;campaign=organic&amp;content=night-drive</a>
+        </p>
+        <p>
+          Optional: include your Apple provider token when available:
+        </p>
+        <p>
+          <a href="?src=instagram&campaign=reels&content=week1&pt=123456">/download/?src=instagram&amp;campaign=reels&amp;content=week1&amp;pt=123456</a>
+        </p>
+      </section>
+
+      <p class="site-copyright">© 2026 Sonarmood. All rights reserved.</p>
+    </main>
+
+    <script>
+      (function () {
+        var appStoreBase = "https://apps.apple.com/us/app/sonarmood/id6766769652";
+        var currentParams = new URLSearchParams(window.location.search);
+
+        var source = currentParams.get("src") || currentParams.get("utm_source") || "website";
+        var campaign = currentParams.get("campaign") || currentParams.get("utm_campaign") || "organic";
+        var content = currentParams.get("content") || currentParams.get("utm_content");
+        var providerToken = currentParams.get("pt");
+
+        var campaignToken = source + "_" + campaign;
+        if (content) {
+          campaignToken += "_" + content;
+        }
+
+        var target = new URL(appStoreBase);
+        target.searchParams.set("utm_source", source);
+        target.searchParams.set("utm_campaign", campaign);
+        if (content) {
+          target.searchParams.set("utm_content", content);
+        }
+        target.searchParams.set("ct", campaignToken);
+        if (providerToken) {
+          target.searchParams.set("pt", providerToken);
+        }
+
+        var link = document.getElementById("open-app-store");
+        link.href = target.toString();
+
+        window.setTimeout(function () {
+          window.location.replace(target.toString());
+        }, 900);
+      })();
+    </script>
+  </body>
+</html>
